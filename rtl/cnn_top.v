@@ -48,7 +48,7 @@ module cnn_top (
 
     conv_layer #(
         .IN_CH(1), .IN_H(28), .IN_W(28), .OUT_CH(16),
-        .WEIGHT_FILE("../conv1_weights_int.mem"),
+        .WEIGHT_FILE("../params/conv1_weights_int.mem"),
         .BIAS_FILE("../params/conv1_bias_acc.mem"),
         .BIAS_WIDTH(20), .RQUANT_MULT(201), .RQUANT_SHIFT(18), .FIRST_LAYER(1)
     ) u_conv1 (
@@ -75,7 +75,7 @@ module cnn_top (
 
     conv_layer #(
         .IN_CH(16), .IN_H(13), .IN_W(13), .OUT_CH(32),
-        .WEIGHT_FILE("../conv2_weights_int.mem"),
+        .WEIGHT_FILE("../params/conv2_weights_int.mem"),
         .BIAS_FILE("../params/conv2_bias_acc.mem"),
         .BIAS_WIDTH(16), .RQUANT_MULT(2637), .RQUANT_SHIFT(21), .FIRST_LAYER(0)
     ) u_conv2 (
@@ -102,7 +102,7 @@ module cnn_top (
 
     fully_connected #(
         .IN_FEATURES(800), .OUT_FEATURES(10),
-        .WEIGHT_FILE("../fc1_weights_int.mem"),
+        .WEIGHT_FILE("../params/fc1_weights_int.mem"),
         .BIAS_FILE("../params/fc_bias_acc.mem"),
         .BIAS_WIDTH(12), .RQUANT_MULT(1965), .RQUANT_SHIFT(21)
     ) u_fc (

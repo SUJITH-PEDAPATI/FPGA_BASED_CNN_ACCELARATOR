@@ -16,7 +16,7 @@ import rtl_emulator
 
 IMAGE_PATH = ROOT / "test" / "image_input_3.mem"
 LABEL_PATH = ROOT / "test" / "image_label_3.txt"
-MANIFEST_PATH = ROOT / "manifest.json"
+MANIFEST_PATH = ROOT / "params" / "manifest.json"
 
 FPGA_CLOCK_HZ = 100_000_000
 FPGA_CNN_COMPUTE_CYCLES = 709_841
@@ -39,7 +39,7 @@ def load_float_model():
     p = manifest["parameters"]
 
     def read_csv(name, shape, scale):
-        vals = [int(x) for x in (ROOT / f"{name}.csv").read_text(encoding="ascii").strip().split()]
+        vals = [int(x) for x in (ROOT / "params" / f"{name}.csv").read_text(encoding="ascii").strip().split()]
         return np.array(vals, dtype=np.float32).reshape(shape) * float(scale)
 
     return {

@@ -64,7 +64,7 @@ module tb_unit_vivado;
         // --------------------------------------------------------
         // ABSOLUTE PATHS -- update if project root changes
         // --------------------------------------------------------
-        .WEIGHT_FILE("F:/QUANTA_2/conv1_weights_int.mem"),
+        .WEIGHT_FILE("F:/QUANTA_2/params/conv1_weights_int.mem"),
         .BIAS_FILE  ("F:/QUANTA_2/params/conv1_bias_acc.mem"),
         // --------------------------------------------------------
         .BIAS_WIDTH(20), .RQUANT_MULT(201), .RQUANT_SHIFT(18), .FIRST_LAYER(1)

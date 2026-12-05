@@ -53,18 +53,18 @@ def get_cpu_info():
     return "Intel Core i7-14650HX @ 2.2 GHz"
 
 def load_manifest():
-    return json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    return json.loads((ROOT / "params" / "manifest.json").read_text(encoding="utf-8"))
 
 def load_parameters():
     manifest = load_manifest()
     p = manifest["parameters"]
 
     def read_csv_float(name, shape, scale):
-        vals = [int(x) for x in (ROOT / f"{name}.csv").read_text(encoding="ascii").strip().split()]
+        vals = [int(x) for x in (ROOT / "params" / f"{name}.csv").read_text(encoding="ascii").strip().split()]
         return np.array(vals, dtype=np.float32).reshape(shape) * float(scale)
 
     def read_csv_int(name, shape):
-        vals = [int(x) for x in (ROOT / f"{name}.csv").read_text(encoding="ascii").strip().split()]
+        vals = [int(x) for x in (ROOT / "params" / f"{name}.csv").read_text(encoding="ascii").strip().split()]
         return np.array(vals, dtype=np.int32).reshape(shape)
 
     # Float32 model parameters

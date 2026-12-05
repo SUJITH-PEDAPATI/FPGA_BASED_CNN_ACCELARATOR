@@ -26,9 +26,9 @@ def read_mem_signed(path, n, width):
 def read_weights(path, n):
     return read_mem_signed(path, n, 8)
 
-w1 = read_weights(ROOT / "conv1_weights_int.mem", 144)
-w2 = read_weights(ROOT / "conv2_weights_int.mem", 4608)
-wf = read_weights(ROOT / "fc1_weights_int.mem", 8000)
+w1 = read_weights(ROOT / "params/conv1_weights_int.mem", 144)
+w2 = read_weights(ROOT / "params/conv2_weights_int.mem", 4608)
+wf = read_weights(ROOT / "params/fc1_weights_int.mem", 8000)
 b1 = read_mem_signed(ROOT / "params/conv1_bias_acc.mem", 16, 20)
 b2 = read_mem_signed(ROOT / "params/conv2_bias_acc.mem", 32, 16)
 bf = read_mem_signed(ROOT / "params/fc_bias_acc.mem", 10, 12)

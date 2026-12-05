@@ -46,8 +46,8 @@ puts "=== Implementation Status: $impl_status ($impl_progress) ==="
 set bit_file [glob -nocomplain "E:/QUANTA_VLSI/success_test_2/success_test_2.runs/impl_1/*.bit"]
 if {[llength $bit_file] > 0} {
     puts "BITSTREAM_SUCCESS: [lindex $bit_file 0]"
-    file copy -force [lindex $bit_file 0] "F:/QUANTA_2/vlsi_design_wrapper_digit3.bit"
-    puts "COPIED_TO: F:/QUANTA_2/vlsi_design_wrapper_digit3.bit"
+    file copy -force [lindex $bit_file 0] "F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit"
+    puts "COPIED_TO: F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit"
 } else {
     puts "NO_BITSTREAM_GENERATED"
 }

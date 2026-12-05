@@ -17,7 +17,7 @@ module conv_layer #(
     parameter integer IN_H         = 28,
     parameter integer IN_W         = 28,
     parameter integer OUT_CH       = 16,
-    parameter         WEIGHT_FILE  = "conv1_weights_int.mem",
+    parameter         WEIGHT_FILE  = "params/conv1_weights_int.mem",
     parameter         BIAS_FILE    = "params/conv1_bias_acc.mem",
     parameter integer BIAS_WIDTH   = 20,
     parameter integer RQUANT_MULT  = 201,

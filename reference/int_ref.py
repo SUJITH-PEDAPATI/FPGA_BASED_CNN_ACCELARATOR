@@ -10,7 +10,7 @@ from fractions import Fraction
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+MANIFEST = json.loads((ROOT / "params" / "manifest.json").read_text(encoding="utf-8"))
 P = MANIFEST["parameters"]
 S_INPUT = Fraction(1, 255)
 S_POOL1 = Fraction(4070276, 1000000 * 127)
@@ -53,7 +53,7 @@ def load_params() -> dict[str, list[int]]:
     out = {}
     for item in P.values():
         out[item["file_base"]] = read_signed_mem(
-            item["file_base"] + ".mem", item["count"])
+            "params/" + item["file_base"] + ".mem", item["count"])
     return out
 
 

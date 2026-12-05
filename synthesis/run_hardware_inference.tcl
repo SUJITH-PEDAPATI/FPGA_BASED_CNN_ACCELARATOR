@@ -11,8 +11,8 @@ set dev [get_hw_devices xc7z020_1]
 current_hw_device $dev
 
 puts "=== Setting Bitstream and Probes ==="
-set_property PROGRAM.FILE {F:/QUANTA_2/vlsi_design_wrapper_digit3.bit} $dev
-set_property PROBES.FILE {F:/QUANTA_2/debug_nets_digit3.ltx} $dev
+set_property PROGRAM.FILE {F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit} $dev
+set_property PROBES.FILE {F:/QUANTA_2/bitstreams/debug_nets_digit3.ltx} $dev
 
 puts "=== Programming FPGA Device ==="
 program_hw_devices $dev

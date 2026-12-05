@@ -31,18 +31,18 @@ set bit_file "E:/QUANTA_VLSI/success_test_1/success_test_1.runs/impl_1/vlsi_desi
 set ltx_file "E:/QUANTA_VLSI/success_test_1/success_test_1.runs/impl_1/debug_nets.ltx"
 
 if {[file exists $bit_file]} {
-    file copy -force $bit_file "F:/QUANTA_2/vlsi_design_wrapper_digit3.bit"
-    file copy -force $bit_file "F:/QUANTA_2/vlsi_design_wrapper.bit"
-    puts "=== Copied bitstream to F:/QUANTA_2/vlsi_design_wrapper_digit3.bit ==="
+    file copy -force $bit_file "F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit"
+    file copy -force $bit_file "F:/QUANTA_2/bitstreams/vlsi_design_wrapper.bit"
+    puts "=== Copied bitstream to F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit ==="
 } else {
     puts "ERROR: Bitstream file was not created!"
     exit 1
 }
 
 if {[file exists $ltx_file]} {
-    file copy -force $ltx_file "F:/QUANTA_2/debug_nets_digit3.ltx"
-    file copy -force $ltx_file "F:/QUANTA_2/debug_nets.ltx"
-    puts "=== Copied debug nets to F:/QUANTA_2/debug_nets_digit3.ltx ==="
+    file copy -force $ltx_file "F:/QUANTA_2/bitstreams/debug_nets_digit3.ltx"
+    file copy -force $ltx_file "F:/QUANTA_2/bitstreams/debug_nets.ltx"
+    puts "=== Copied debug nets to F:/QUANTA_2/bitstreams/debug_nets_digit3.ltx ==="
 }
 
 close_project

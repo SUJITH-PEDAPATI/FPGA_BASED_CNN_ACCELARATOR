@@ -47,13 +47,13 @@ if {[llength $rpt_files] > 0} {
 # Save a permanent backup copy in F:/QUANTA_2/
 set bit_file "E:/QUANTA_VLSI/success_test_1/success_test_1.runs/impl_1/vlsi_design_wrapper.bit"
 if {[file exists $bit_file]} {
-    file copy -force $bit_file "F:/QUANTA_2/vlsi_design_wrapper.bit"
-    puts "BITSTREAM_BACKUP_SAVED: F:/QUANTA_2/vlsi_design_wrapper.bit"
+    file copy -force $bit_file "F:/QUANTA_2/bitstreams/vlsi_design_wrapper.bit"
+    puts "BITSTREAM_BACKUP_SAVED: F:/QUANTA_2/bitstreams/vlsi_design_wrapper.bit"
 }
 set ltx_file "E:/QUANTA_VLSI/success_test_1/success_test_1.runs/impl_1/debug_nets.ltx"
 if {[file exists $ltx_file]} {
-    file copy -force $ltx_file "F:/QUANTA_2/debug_nets.ltx"
-    puts "LTX_BACKUP_SAVED: F:/QUANTA_2/debug_nets.ltx"
+    file copy -force $ltx_file "F:/QUANTA_2/bitstreams/debug_nets.ltx"
+    puts "LTX_BACKUP_SAVED: F:/QUANTA_2/bitstreams/debug_nets.ltx"
 }
 
 close_project

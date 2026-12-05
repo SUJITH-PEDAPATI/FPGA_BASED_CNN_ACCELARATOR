@@ -30,7 +30,7 @@ module tb_unit;
 
     conv_layer #(
         .IN_CH(1),.IN_H(28),.IN_W(28),.OUT_CH(16),
-        .WEIGHT_FILE("../conv1_weights_int.mem"),
+        .WEIGHT_FILE("../params/conv1_weights_int.mem"),
         .BIAS_FILE("../params/conv1_bias_acc.mem"),
         .BIAS_WIDTH(20),.RQUANT_MULT(201),.RQUANT_SHIFT(18),.FIRST_LAYER(1)
     ) u_c1 (

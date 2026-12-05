@@ -25,8 +25,8 @@ puts "    xsim CWD    : [pwd]"
 # cnn_top.v uses: "../conv1_weights_int.mem" -> needs to be one level up
 # from xsim CWD.  Copy to both locations to be safe.
 foreach f {conv1_weights_int.mem conv2_weights_int.mem fc1_weights_int.mem} {
-    file copy -force "$root/$f" "./$f"
-    file copy -force "$root/$f" "../$f"
+    file copy -force "$root/params/$f" "./$f"
+    file copy -force "$root/params/$f" "../$f"
 }
 
 # params/ bias files (used with "../params/*.mem")

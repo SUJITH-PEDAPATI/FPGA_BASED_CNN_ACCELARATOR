@@ -10,10 +10,10 @@ puts "=== Routing clock net to pin Y9 ==="
 route_design
 
 puts "=== Writing debug probes ==="
-write_debug_probes -force {F:/QUANTA_2/debug_nets_digit3.ltx}
+write_debug_probes -force {F:/QUANTA_2/bitstreams/debug_nets_digit3.ltx}
 
 puts "=== Writing bitstream ==="
-write_bitstream -force {F:/QUANTA_2/vlsi_design_wrapper_digit3.bit}
+write_bitstream -force {F:/QUANTA_2/bitstreams/vlsi_design_wrapper_digit3.bit}
 
 puts "=== Bitstream and debug nets generated successfully ==="
 exit

@@ -18,7 +18,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE_PATH = ROOT / "test" / "image_input.mem"
 LABEL_PATH = ROOT / "test" / "image_label.txt"
-MANIFEST_PATH = ROOT / "manifest.json"
+MANIFEST_PATH = ROOT / "params" / "manifest.json"
 
 NUM_WARMUP = 10
 NUM_ITERATIONS = 200
@@ -33,7 +33,7 @@ def load_float_model():
     p = manifest["parameters"]
 
     def read_csv(name, shape, scale):
-        vals = [int(x) for x in (ROOT / f"{name}.csv").read_text(encoding="ascii").strip().split()]
+        vals = [int(x) for x in (ROOT / "params" / f"{name}.csv").read_text(encoding="ascii").strip().split()]
         return np.array(vals, dtype=np.float32).reshape(shape) * float(scale)
 
     w1 = read_csv("conv1_weights_int", [16, 1, 3, 3], p["0.weight"]["scale"])

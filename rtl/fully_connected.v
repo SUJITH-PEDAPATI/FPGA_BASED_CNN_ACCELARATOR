@@ -10,7 +10,7 @@
 module fully_connected #(
     parameter integer IN_FEATURES  = 800,
     parameter integer OUT_FEATURES = 10,
-    parameter         WEIGHT_FILE  = "fc1_weights_int.mem",
+    parameter         WEIGHT_FILE  = "params/fc1_weights_int.mem",
     parameter         BIAS_FILE    = "params/fc_bias_acc.mem",
     parameter integer BIAS_WIDTH   = 12,
     parameter integer RQUANT_MULT  = 1965,
