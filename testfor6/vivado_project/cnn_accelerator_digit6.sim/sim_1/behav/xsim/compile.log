@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/sources/hdl/argmax.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module argmax
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/sources/hdl/cnn_top_vivado.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cnn_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/sources/hdl/conv_layer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv_layer
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/sources/hdl/fully_connected.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fully_connected
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/sources/hdl/quantization.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module quantization
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/simulation/testbenches/tb_vivado_mnist.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_vivado_mnist
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/QUANTA_2/testfor6/vivado_project/cnn_accelerator_digit6.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

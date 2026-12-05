@@ -1,0 +1,21 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: E:/vivado_2026_1/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_vivado_mnist_behav xil_defaultlib.tb_vivado_mnist xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.quantization(RELU=1)
+Compiling module xil_defaultlib.conv_layer(WEIGHT_FILE="F:/QUANT...
+Compiling module xil_defaultlib.quantization(MULT=2637,SHIFT=21,...
+Compiling module xil_defaultlib.conv_layer(IN_CH=16,IN_H=13,IN_W...
+Compiling module xil_defaultlib.fully_connected(WEIGHT_FILE="F:/...
+Compiling module xil_defaultlib.argmax
+Compiling module xil_defaultlib.cnn_top
+Compiling module xil_defaultlib.tb_vivado_mnist
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_vivado_mnist_behav

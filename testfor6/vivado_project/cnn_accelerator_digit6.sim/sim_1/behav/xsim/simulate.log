@@ -1,0 +1,35 @@
+Time resolution is 1 ps
+=== QUANTA_2 Vivado Behavioral Simulation for Digit 6 ===
+    Testbench: tb_vivado_mnist.v
+    Image:     test/image_input_6.mem (MNIST index=11, label=6)
+
+Image loaded. img[0]=0x00  img[391]=0x00  img[783]=0x00
+Reset released at 55000 ns.
+Starting inference at 95000 ns...
+All 784 pixels fed. Waiting for done_o...
+
+=== Inference complete at 7106355000 ns ===
+    Clock cycles after pixel feed: 709841
+
+=== RTL Output Logits ===
+  logit[0] =    4  (digit 0)
+  logit[1] =  -47  (digit 1)
+  logit[2] =  -33  (digit 2)
+  logit[3] =  -44  (digit 3)
+  logit[4] =  -40  (digit 4)
+  logit[5] =  -14  (digit 5)
+  logit[6] =   41  (digit 6)
+  logit[7] =  -54  (digit 7)
+  logit[8] =   -8  (digit 8)
+  logit[9] =  -46  (digit 9)
+
+RTL predicted digit : 6
+Ground truth label  : 6
+
+RESULT: CORRECT  -- prediction matches ground truth label 6
+
+=== Expected (Python RTL emulator) ===
+  logits = [4, -47, -33, -44, -40, -14, 41, -54, -8, -46]
+  pred   = 6
+EMULATOR CHECK: ALL 10 LOGITS MATCH -- bit-exact agreement.
+$finish called at time : 7106455 ns : File "F:/QUANTA_2/testfor6/vivado_project/simulation/testbenches/tb_vivado_mnist.v" Line 151
